@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: DigiRae
+Version: 0.1.0
+Summary: A digitized version of ASHRAE methods based on the content of the University of Pretoria module MLR780
+Author-email: Darren Hill <darren.hill@tuks.co.za>
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: numpy
+Requires-Dist: scipy
+
+# DigiRAE
+A digitized version of ASHRAE methods based on the University of Pretoria module MLR780 content.

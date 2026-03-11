@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "DigiRae"
+version = "0.1.0"
+description = "A digitized version of ASHRAE methods based on the content of the University of Pretoria module MLR780"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Darren Hill", email = "darren.hill@tuks.co.za" }
+]
+dependencies = [
+  "numpy",
+  "scipy"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
